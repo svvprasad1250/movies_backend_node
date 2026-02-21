@@ -1,0 +1,37 @@
+[
+    {
+        "id": "73244742-c2cd-40e3-b53d-de26e491f06c",
+        "title": "Avengers: Age of Ultron",
+        "year": 2015,
+        "genre": "Action-Adventure",
+        "rating": "8.4"
+    },
+    {
+        "id": "64a5f572-45ac-459f-9cf8-d3b482852324",
+        "title": "Avengers: The Dooms Day",
+        "year": 2017,
+        "genre": "Thriller-war/horror",
+        "rating": "9.3"
+    },
+    {
+        "id": "3c52cddd-4331-42ff-8191-50705ea50213",
+        "title": "Iron Man 1",
+        "year": 2008,
+        "genre": "Adventure-war",
+        "rating": "8.7"
+    },
+    {
+        "title": "Hulk: The Incredible",
+        "year": 2018,
+        "genre": "Thriller-Comedy",
+        "rating": "7.7",
+        "id": "2bcfbb96-dfcf-40cf-a633-28d2a0c84491"
+    },
+    {
+        "id": "4d353cca-9880-435b-bff8-653efeb8ec4e",
+        "title": "wakanda forever",
+        "year": 2021,
+        "genre": "Action-Adventure",
+        "rating": "9.8"
+    }
+]
