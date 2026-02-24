@@ -4,48 +4,55 @@
         "name": "prasad",
         "email": "prasad@yopmail.com",
         "password": "abcd@1234",
-        "mobile": 1287450923
+        "mobile": 1287450923,
+        "darkMode": true
     },
     {
         "id": "c2219113-af36-4f46-b143-a5f5d29855ed",
         "name": "ammulu",
         "email": "ammu@yopmail.com",
         "password": "abcd@1234",
-        "mobile": 1287450923
+        "mobile": 1287450923,
+        "darkMode": false
     },
     {
         "id": "24ef40fb-3bf8-4236-b979-d04e1ece553a",
         "name": "anusha",
         "email": "anu@yopmail.com",
         "password": "abcd@1234",
-        "mobile": 1287450923
+        "mobile": 1287450923,
+        "darkMode": false
     },
     {
         "id": "b9383c15-30d5-4aca-929b-f933ec1bedf3",
         "name": "hema",
         "email": "hema@yopmail.com",
         "password": "abcd@1234",
-        "mobile": 9865422345
+        "mobile": 9865422345,
+        "darkMode": false
     },
     {
         "id": "55149604-4858-4e2e-af66-711ca89ddac8",
         "name": "tony stark",
         "email": "tony@yopmail.com",
         "password": "abcd@1234",
-        "mobile": 2345421235
+        "mobile": 2345421235,
+        "darkMode": false
     },
     {
         "id": "ccb81be6-bf7b-440b-b8e1-07b7ec415ee4",
         "name": "steeve",
         "email": "rogers@yopmail.com",
         "password": "abcd@1234",
-        "mobile": 8678934932
+        "mobile": 8678934932,
+        "darkMode": false
     },
     {
         "id": "8ceb7522-0f07-4e0c-8c4e-ea9357345c20",
         "name": "rajesh",
         "email": "rajesh@yopmail.com",
         "password": "abcd@1234",
-        "mobile": 1287450923
+        "mobile": 1287450923,
+        "darkMode": false
     }
 ]

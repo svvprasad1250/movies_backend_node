@@ -22,7 +22,8 @@ module.exports = async (req, res) => {
             name: body.name,
             email: body.email,
             password: body.password,
-            mobile: body.mobile
+            mobile: body.mobile,
+            darkMode:false
         };
 
         req.users.push(newUser);
@@ -37,7 +38,8 @@ module.exports = async (req, res) => {
             userId:newUser.id,
             userName:newUser.name,
             message:"Sign up successfully",
-            token
+            token,
+            darkMode:newUser.darkMode
         }));
     }
 
@@ -67,7 +69,8 @@ module.exports = async (req, res) => {
             userId:user.id,
             userName:user.name,
             message:"Logged in successfully",
-            token
+            token,
+            darkMode:user.darkMode
         }));
     }else{
         res.statusCode=400;

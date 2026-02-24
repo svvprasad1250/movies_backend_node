@@ -10,7 +10,7 @@
         "id": "64a5f572-45ac-459f-9cf8-d3b482852324",
         "title": "Avengers: The Dooms Day",
         "year": 2017,
-        "genre": "Thriller-war/horror",
+        "genre": "Thriller-war-horror",
         "rating": "9.3"
     },
     {
@@ -33,5 +33,12 @@
         "year": 2021,
         "genre": "Action-Adventure",
         "rating": "9.8"
+    },
+    {
+        "id": "dcca4f09-69c8-452a-b965-81ce4ca1372b",
+        "title": "Captain america : The First avenger",
+        "year": 2014,
+        "genre": "Action-war",
+        "rating": "8.9"
     }
 ]
